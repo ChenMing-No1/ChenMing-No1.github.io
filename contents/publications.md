@@ -7,7 +7,7 @@
 #### Published -->
 - <strong>Xu Zhao</strong>, Ren Liu, and Weiran Shen (2025). Public signaling in markets with information asymmetry using a limited number of signals. Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence (IJCAI). [[Paper]](https://www.ijcai.org/proceedings/2025/456)
 
-- <strong>Xu Zhao</strong>, Weiran Shen (2027). Finite or Explainable Signaling Policy Is 1/e-Efficient in an Adversarial Certification Market. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI).
+- <strong>Xu Zhao</strong>, Weiran Shen (2027). Finite or Explainable Signaling Policy Is 1/e-Efficient in an Adversarial Certification Market. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI). [[PDF]](/papers/Finite_or_Explainable_Signaling_Policy_Is_1_over_e_Efficient_in_an_Adversarial_Certification_Market_AAAI2027__full_paper_.pdf)
 
 <!-- - X. Yang, <strong>S. Li</strong>, A. Cao*, C. Wang*, Y. Liu, X. Bai, and Q. Niu (2024). Deep Transfer Learning for P-wave Arrival Identification and Automatic Seismic Source Location in Underground Mines. <strong>International Journal of Rock Mechanics and Mining Sciences</strong>. [[Paper]](https://doi.org/10.1016/j.ijrmms.2024.105888)
 
