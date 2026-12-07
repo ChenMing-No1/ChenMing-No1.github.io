@@ -5,7 +5,7 @@
 - <strong>Xu Zhao</strong>, Xiaopeng Ye, Chen Xu, Weiran Shen, and Jun Xu (2025). Enhancing Long-Term Welfare in Recommender Systems: An Information Revelation Approach. <strong>Under Review</strong> [[Paper]](https://arxiv.org/abs/2510.10511)
 
 #### Published -->
-- <strong>Xu Zhao</strong>, Ren Liu, and Weiran Shen (2025). Public signaling in markets with information asymmetry using a limited number of signals. Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence (IJCAI). [[Paper]](https://www.ijcai.org/proceedings/2025/456)
+- <strong>Xu Zhao</strong>, Ren Liu, and Weiran Shen (2025). Public signaling in markets with information asymmetry using a limited number of signals. Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence (IJCAI). [[Paper]](https://www.ijcai.org/proceedings/2025/456)[[PDF]](/papers/Public_Signaling_in_Markets_with_Information_Asymmetry_Using_a_Limited_Number_of_Signals__full_paper_.pdf)
 
 - <strong>Xu Zhao</strong>, Weiran Shen (2027). Finite or Explainable Signaling Policy Is 1/e-Efficient in an Adversarial Certification Market. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI). [[PDF]](/papers/Finite_or_Explainable_Signaling_Policy_Is_1_over_e_Efficient_in_an_Adversarial_Certification_Market_AAAI2027__full_paper_.pdf)
 
